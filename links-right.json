@@ -58,5 +58,9 @@
   {
     "title": "stov-px",
     "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/stov-px/"
+  },
+  {
+    "title": "stov-logs",
+    "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/stov-logs/"
   }
 ]
