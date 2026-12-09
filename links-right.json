@@ -42,5 +42,9 @@
   {
     "title": "startover-bug",
     "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/startover-bug/"
+  },
+  {
+    "title": "startover-bug-proxy",
+    "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/startover-bug-proxy/"
   }
 ]
