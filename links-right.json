@@ -66,5 +66,9 @@
   {
     "title": "stov-logs-bis",
     "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/stov-logs-bis/"
+  },
+  {
+    "title": "stov-with-logs",
+    "url": "https://smarttv.atresplayer.com/_pruebas/DEVOPS/stov-with-logs/"
   }
 ]
